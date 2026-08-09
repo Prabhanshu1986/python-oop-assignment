@@ -1,0 +1,56 @@
+============ Q1 - Multiple inheritance ============
+Top three by rating, displayed by ascending joining date:
+ID       Gender         Salary   Rating   Joining date
+--------------------------------------------------------
+E103     Male         81000.00        5 2019-11-20
+E101     Female       72000.00        5 2021-06-15
+E105     Non-binary   79000.00        5 2022-03-05
+
+============ Q2 - Vehicle fare polymorphism ============
+Bus: 50.00
+Car: 120.00
+Train: 75.00
+Truck: 200.00
+Ship: 300.00
+TotalFare: 745.00
+
+============ Q3 - Cricket score ============
+Highest individual score: ('Dravid', 105)
+Assignment example: ('Balaji', 200)
+Highest combined score: ('Balaji', 174)
+
+============ Q4 - Higher/lower card game ============
+9 of Diamonds -> guessed higher -> Jack of Clubs: correct; score=20
+Jack of Clubs -> guessed lower -> Ace of Diamonds: incorrect; score=5
+Ace of Diamonds -> guessed higher -> 4 of Spades: incorrect; score=-10
+4 of Spades -> guessed lower -> 5 of Clubs: incorrect; score=-25
+5 of Clubs -> guessed higher -> 6 of Clubs: correct; score=-5
+6 of Clubs -> guessed lower -> 10 of Hearts: incorrect; score=-20
+10 of Hearts -> guessed higher -> 8 of Clubs: incorrect; score=-35
+Use --card-game to play interactively.
+
+============ Q5 - Car dictionary ============
+{'color': 'blue', 'speed': 'medium', 'x_position': 19, 'y_position': 72}
+
+============ Q6 - Abstraction ============
+Circle area: 28.27
+Rectangle area: 20.00
+
+============ Q7 - Polymorphism and name mangling ============
+Email to learner@example.com: Assignment received
+SMS to +91-9000000000: Assignment received
+Private member through its mangled name: Assignment received
+
+============ Q8 - map() and filter() ============
+[1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400, 441, 484, 529, 576, 625, 676, 729, 784, 841, 900, 961, 1024, 1089, 1156, 1225, 1296, 1369, 1444, 1521, 1600, 1681, 1764, 1849, 1936, 2025, 2116, 2209, 2304, 2401, 2500]
+
+============ Q9-Q12 - Triangle hierarchy ============
+Number of sides: 3
+The angles belong to a triangle.
+Valid: True
+Acute: True
+Obtuse: False
+Isosceles property: True
+Right-triangle property: True
+Equilateral property: True
+Isosceles-right property: True
